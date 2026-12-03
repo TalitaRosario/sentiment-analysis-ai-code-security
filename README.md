@@ -116,7 +116,7 @@ A reprodução integral dos experimentos depende da disponibilidade dos datasets
 **Centro:** Centro de Ciências Exatas e Tecnológicas (CETEC)  
 **Curso:** Bacharelado em Ciências Exatas e Tecnológicas  
 **Período da pesquisa:** 2025  
-**Apresentação do TCC:** início de 2026
+**Apresentação do TCC:** Julho de 2026
 
 ## Referência
 
